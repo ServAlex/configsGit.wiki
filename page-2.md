@@ -1,0 +1,1 @@
+[main page](https://github.com/ServAlex/configsGit/wiki)
